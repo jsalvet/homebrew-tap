@@ -3,16 +3,16 @@
 class Bikeshedder < Formula
   desc "Native code review for GitHub and GitLab"
   homepage "https://bikeshedder.app"
-  version "0.1.2"
+  version "0.2.0"
   license "GPL-3.0-or-later"
 
   on_arm do
-    url "https://github.com/jsalvet/bikeshedder/releases/download/v0.1.2/bikeshedder-0.1.2-aarch64-apple-darwin.tar.gz"
-    sha256 "54aed370503074988d3e88fb285a1c12d4307a9af63986506f548bbcb60f8031"
+    url "https://github.com/jsalvet/bikeshedder/releases/download/v0.2.0/bikeshedder-0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "780af6abf00cbf74cdf2fc7d925bdf97daed975dde0f584a3752ae97aa61db21"
   end
   on_intel do
-    url "https://github.com/jsalvet/bikeshedder/releases/download/v0.1.2/bikeshedder-0.1.2-x86_64-apple-darwin.tar.gz"
-    sha256 "20bf9623d57d7506058a99c20b4f59692009a3bbb05cc7912410f9302568fe54"
+    url "https://github.com/jsalvet/bikeshedder/releases/download/v0.2.0/bikeshedder-0.2.0-x86_64-apple-darwin.tar.gz"
+    sha256 "978bf51721cea80df9c4c423ce4eb74e1f450f5d1ac41b2f55f4face6df84340"
   end
 
   depends_on :macos
